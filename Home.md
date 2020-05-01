@@ -1,4 +1,4 @@
-# brainfuck-compiler-c
+# brainf*ck-compiler-c
 
 ## sample demo
 
