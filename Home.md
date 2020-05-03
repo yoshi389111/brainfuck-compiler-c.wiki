@@ -16,3 +16,4 @@
 * :beetle: `:beetle:` bug fix
 * :sparkles: `:sparkles:` new feature
 * :pencil: `:pencil:` add/modify documents
+* :wrench: `:wrench:` environment / settings
