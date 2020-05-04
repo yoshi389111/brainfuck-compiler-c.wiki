@@ -17,3 +17,4 @@
 * :sparkles: `:sparkles:` new feature
 * :pencil: `:pencil:` add/modify documents
 * :wrench: `:wrench:` environment / settings
+* :fire: `:fire:` delete files
